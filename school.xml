@@ -1,0 +1,10 @@
+<?xml versuion="1.0" encoding="UTF-8"?>
+<School name= "DPS" principal= "Anil">
+    <Students>
+        <Student rollno="1">
+            <Name>John</Name>
+            <Age>15</Age>
+            <Grade>10</Grade>
+        </Student>
+    </Students>
+</School>

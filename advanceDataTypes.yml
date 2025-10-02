@@ -1,0 +1,78 @@
+students: !!seq
+ - marks
+ - name
+ - age
+
+fruits: !!set
+  apple: null
+  banana: null
+  cherry: null
+
+sparse seq: !!seq
+ - one
+ - two
+ - 
+ - Null
+ - five
+
+nested:
+  - name: John
+    age: 30
+    skills:
+      - Python
+      - JavaScript
+  - name: Jane
+    age: 25
+    skills:
+      - Java
+      - C++
+
+# key: value pairs are called maps
+person: !!map
+  name: Alice
+  age: 28
+  city: New York
+
+# pairs 
+pair example: !!pairs
+  - job: Engineer
+  - [name, Bob]
+  - [age, 32]
+  - [city, Los Angeles]
+
+pair2: !!pairs [fruit: mango, color: yellow]
+
+name: !!set
+  ? John
+  ? Alice
+  ? Bob
+  ? Alice # duplicate, will be ignored
+
+# dictionary
+People: !!omap
+  - name: Charlie
+  - age: 35
+  - city: Chicago
+  - job: Teacher
+
+
+# Reuse & Reference
+
+liking: &likes
+  favorite_fruit: &fruit_ref "apple" # using anchor
+  favorite_color: &color_ref "blue"
+
+person1:
+  name: David
+  age: 40
+  fruit: *fruit_ref
+  color: *color_ref
+
+person2:
+  name: Eva
+  <<: *likes # merge all key-value pairs from 'liking'
+  favorite_fruit: "banana" # override favorite_fruit
+
+person3:
+  name: Ali
+  <<: *likes # merge all key-value pairs from 'liking'

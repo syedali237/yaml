@@ -1,0 +1,15 @@
+{
+    "School": [
+        {
+            "name": "Springfield High",
+            "principal": "Seymour Skinner",
+            "Students" : [
+                {
+                    "name": "Bart Simpson",
+                    "age": 10,
+                    "grade": "5th"
+                }
+            ]
+        }
+    ]
+}

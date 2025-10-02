@@ -1,0 +1,49 @@
+# String Variables
+myself: Syed Ali
+fruit: "apple"
+job: "developer"
+
+bio: |
+  I am a software developer.
+  I love coding and building applications.
+
+message: >
+  This is a long message that spans
+  multiple lines but will be folded
+  into a single line.
+
+number: 42
+pi: 3.14159
+is_active: true
+is_admin: false
+booleanValue: No # n, N, no, NO, false, FALSE, False, off, OFF, Off are considered false.
+# Everything else is true.
+
+# Special Data Types
+zero: !!int 0
+positive: !!int 25
+negative: !!int -15
+binary: !!int 0b1010 # binary for 10
+octal: !!int 0o12    # octal for 10
+hexadecimal: !!int 0xA # hexadecimal for 10
+commaValue: !!int "1,000" # 1000
+commaValue2: !!int "1_000" # 1,000
+exponential: !!int "1e3" # 1000
+exponential2: 6.3e4 # 63000.0
+
+# Floating Point Numbers
+float1: !!float 3.14
+infinity: !!float .inf
+neg_infinity: !!float -.inf
+not_a_number: !!float .nan
+
+# Null Values
+surname: !!null Null # or null Null NULL ~
+~: this is a null key
+
+# Dates and Times
+date: !!timestamp 2023-10-05
+datetime: !!timestamp 2023-10-05T14:30:00Z
+datetime_local: !!timestamp 2023-10-05T14:30:00
+# India Standard Time (IST) is UTC+5:30
+datetime_ist: !!timestamp 2023-10-05T14:30:00+05:30

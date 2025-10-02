@@ -1,0 +1,19 @@
+"key" : "value example"
+"apple" : "I am a fruit"
+1 : "I am a number"
+---
+# lists
+- apple
+- banana
+- cherry
+- Apple # Case sensitive
+--- # seperating multiple documents
+cities:
+  - New York
+  - Los Angeles
+  - Chicago
+---
+cities: ["New York", "Los Angeles", "Chicago"]
+---
+{mango: "I am a fruit", age: 10}
+... # end of document
